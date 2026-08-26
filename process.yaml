@@ -6,6 +6,7 @@ payload:
   - PROCESS-NAME,codex.exe
   - PROCESS-NAME,Codex.exe
   - PROCESS-NAME,ChatGPT Classic.exe
-
+  - PROCESS-NAME,claude.exe
+  - PROCESS-NAME,cowork-svc.exe
   - DOMAIN-SUFFIX,researchgate.net
   - DOMAIN-SUFFIX,rgstatic.net
