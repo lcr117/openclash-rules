@@ -21,3 +21,4 @@ payload:
   - DOMAIN-SUFFIX,zhihuiya.com
   - DOMAIN-SUFFIX,pku.edu.cn
   - DOMAIN,pubs.acs.org
+  - DOMAIN-SUFFIX,acs.org
