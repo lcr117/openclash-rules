@@ -17,3 +17,7 @@ payload:
   - DOMAIN,sciencedirect.elseviercdn.cn
   - DOMAIN-SUFFIX,sciencedirectassets.com
   - DOMAIN,china1.elsevier.com
+  - DOMAIN-KEYWORD,wanfangdata
+  - DOMAIN-SUFFIX,zhihuiya.com
+  - DOMAIN-SUFFIX,pku.edu.cn
+  - DOMAIN,pubs.acs.org
